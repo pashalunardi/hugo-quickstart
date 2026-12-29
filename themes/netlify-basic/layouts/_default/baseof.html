@@ -2,10 +2,20 @@
 <html>
     {{- partial "head.html" . -}}
     <body>
+<link rel="canonical" href="{{ .Permalink }}">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<style id="pika-theme-fix">:root{--pika-accent:#b45309;--pika-bg:#fffbeb}img,video,iframe{max-width:100%;height:auto}body{overflow-x:hidden;background:var(--pika-bg)}a{color:var(--pika-accent)}table{display:block;overflow-x:auto}article,main{line-height:1.65}@media(max-width:640px){body{font-size:16px;line-height:1.6}h1{font-size:1.7rem}h2{font-size:1.35rem}}</style>
         {{- partial "header.html" . -}}
         <div id="content">
-        {{- block "main" . }}{{- end }}
+        <div style="text-align:center;margin:16px auto;max-width:300px"><div style="font-size:11px;color:#888">Advertisement</div><script type="text/javascript">atOptions={'key':'be0477572387221ea82502ae95913c4c','format':'iframe','height':250,'width':300,'params':{}};</script><script type="text/javascript" src="https://bicea.org/22/be0477572387221ea82502ae95913c4c"></script></div>
+{{- block "main" . }}{{- end }}
         </div>
         {{- partial "footer.html" . -}}
-    </body>
+    <div style="text-align:center;margin:16px auto;max-width:300px"><div style="font-size:11px;color:#888">Advertisement</div><script type="text/javascript">atOptions={'key':'50d1ac3cdeb678c787a6984bbc9c59fb','format':'iframe','height':250,'width':300,'params':{}};</script><script type="text/javascript" src="https://bauval.org/22/50d1ac3cdeb678c787a6984bbc9c59fb"></script></div>
+<div style="text-align:center;margin:16px auto"><div style="font-size:11px;color:#888">Sponsored</div>{{ $pikaLinks := slice "https://omg10.com/4/10062508" "https://omg10.com/4/10062507" "https://omg10.com/4/10062506" "https://omg10.com/4/10062505" "https://omg10.com/4/11484220" }}{{ $pikaLink := index $pikaLinks (mod (len .RelPermalink) 5) }}<a href="{{ $pikaLink }}" target="_blank" rel="nofollow sponsored noopener">Advertisement &mdash; Sponsored Link</a></div>
+<script type="text/javascript" src="https://afders.org/1/0d460632bb4afb05a383fd1c5396f012"></script>
+<script type="text/javascript" src="https://bicea.org/14/48a94d5b70e6c86edd735f8a0e68daba"></script>
+<!-- Histats.com START --><script type="text/javascript">var _Hasync=_Hasync||[];_Hasync.push(['Histats.start','1,4468521,4,0,0,0,00010000']);_Hasync.push(['Histats.fasi','1']);_Hasync.push(['Histats.track_hits','']);(function(){var hs=document.createElement('script');hs.type='text/javascript';hs.async=true;hs.src='//s10.histats.com/js15_as.js';(document.getElementsByTagName('head')[0]||document.getElementsByTagName('body')[0]).appendChild(hs);})();</script><noscript><a href="/" target="_blank"><img src="//sstatic1.histats.com/0.gif?4468521&101" alt="free hit counter" border="0"></a></noscript><!-- Histats.com END -->
+</body>
 </html>
