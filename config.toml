@@ -1,4 +1,17 @@
-baseURL = 'http://hugo-quickstart-template.netlify.com'
-languageCode = 'en-us'
-title = 'Netlify + Hugo Quickstart'
-theme = 'netlify-basic'
+baseURL = "https://hugo-quickstart.voltaihub.workers.dev/"
+languageCode = "en-us"
+title = "Hugo Quickstart Guide: Build a Fast Static Website"
+theme = "netlify-basic"
+
+[params]
+  description = "A practical Hugo quickstart guide covering setup, content, themes and deployment for fast static websites."
+
+[menu]
+  [[menu.main]]
+    name = "AI Daily"
+    url = "https://www.aidaily.web.id/"
+    weight = 10
+  [[menu.main]]
+    name = "TeknoAI"
+    url = "https://www.teknoai.web.id/"
+    weight = 11

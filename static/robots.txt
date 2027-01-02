@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hugo-quickstart.voltaihub.workers.dev/sitemap.xml
